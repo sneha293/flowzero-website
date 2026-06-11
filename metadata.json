@@ -1,0 +1,6 @@
+{
+  "name": "FlowZero",
+  "description": "Premium landing page for FlowZero, the ultra-secure offline voice dictation writing assistant. Local whisper transcription, speed comparison, interactive security model, and interactive live simulator.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
